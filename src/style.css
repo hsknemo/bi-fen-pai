@@ -1,0 +1,81 @@
+/* 比分牌 - 全局样式 */
+:root {
+  /* 山蓝色 - 比分牌 */
+  --mountain-blue: #5B9AA0;
+  --mountain-blue-hover: #4a858b;
+  /* 白色 - 人员名字牌 */
+  --name-card-bg: #ffffff;
+  /* 黑色 - 页面背景 */
+  --page-bg: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Firefox 滚动条 */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(91, 154, 160, 0.5) rgba(255, 255, 255, 0.05);
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--page-bg);
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #fff;
+}
+
+#app {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* 响应式断点 */
+/* 手机端 < 768px */
+@media (max-width: 767px) {
+  #app {
+    padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) max(2rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  }
+}
+
+/* iPad 端 768px - 1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+  #app {
+    padding: 1.5rem;
+  }
+}
+
+/* 滚动条样式 - WebKit (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(91, 154, 160, 0.5);
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(91, 154, 160, 0.7);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: #5B9AA0;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
